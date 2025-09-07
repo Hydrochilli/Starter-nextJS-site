@@ -1,0 +1,11 @@
+{
+  "name": "outdoor-edu-website",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n WEB,API -c blue,magenta \"npm run dev --workspace frontend\" \"npm run dev --workspace backend\""
+  }
+}
